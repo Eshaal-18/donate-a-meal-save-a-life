@@ -12,12 +12,12 @@
 
 <body>
 
-    <!-- Navigation Bar -->
+    <!-- HEADER -->
     <header>
-        <nav>
-            <h2 class="logo">Donate a Meal</h2>
+        <nav class="navbar">
+            <h2 class="logo">Donate a Meal & Save a Life<span>.</span></h2>
 
-            <ul>
+            <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="table.html">Donations</a></li>
                 <li><a href="form.html">Donate Now</a></li>
@@ -26,9 +26,8 @@
         </nav>
     </header>
 
-    <!-- Form Heading -->
+    <!-- FORM HEADING -->
     <section class="page-heading">
-
         <h1>Make a Difference Today</h1>
 
         <p>
@@ -36,87 +35,75 @@
             and take a step towards helping someone in need.
             Your willingness to share can make a meaningful difference.
         </p>
-
     </section>
 
-    <!-- Donation Form -->
+    <!-- DONATION FORM -->
     <section class="donation-form">
 
-        <h2>Donation Details</h2>
+        <h2>Donor Details</h2>
 
         <form id="donationForm">
 
-            <!-- Name -->
             <label for="name">Full Name:</label>
             <input type="text" id="name" name="name"
                    placeholder="Enter your full name" required>
 
-            <!-- Email -->
             <label for="email">Email Address:</label>
             <input type="email" id="email" name="email"
                    placeholder="Enter your email address" required>
 
-            <!-- Phone -->
             <label for="phone">Contact Number:</label>
             <input type="tel" id="phone" name="phone"
                    placeholder="Enter your contact number" required>
 
-            <!-- Food Category -->
             <label for="food">Select Food Category:</label>
             <select id="food" name="food" required>
-
                 <option value="">Choose a food category</option>
                 <option value="Grains">Grains</option>
                 <option value="Dairy">Dairy Products</option>
                 <option value="Fresh Food">Fresh Food</option>
                 <option value="Dry Food">Dry Food</option>
                 <option value="Essentials">Food Essentials</option>
-
             </select>
 
-            <!-- Food Item -->
             <label for="item">Food Item:</label>
             <input type="text" id="item" name="item"
                    placeholder="e.g. Rice, Flour, Milk" required>
 
-            <!-- Quantity -->
             <label for="quantity">Quantity:</label>
             <input type="text" id="quantity" name="quantity"
                    placeholder="e.g. 5 kg, 2 packets" required>
 
-            <!-- Donation Type -->
-            <p>Donation Type:</p>
+            <p class="donation-type-heading">Donation Type:</p>
 
-            <label>
-                <input type="radio" name="donationType"
-                       value="One-time" required>
-                One-time Donation
-            </label>
+            <div class="radio-options">
+                <label>
+                    <input type="radio" name="donationType"
+                           value="One-time" required>
+                    One-time Donation
+                </label>
 
-            <label>
-                <input type="radio" name="donationType"
-                       value="Regular">
-                Regular Donation
-            </label>
+                <label>
+                    <input type="radio" name="donationType"
+                           value="Regular">
+                    Regular Donation
+                </label>
+            </div>
 
-            <!-- Message -->
             <label for="message">Additional Message:</label>
             <textarea id="message" name="message"
                       rows="4"
                       placeholder="Write any additional details here..."></textarea>
 
-            <!-- Submit Button -->
             <button type="submit" class="btn">
                 Submit Donation
             </button>
 
         </form>
-
     </section>
 
-    <!-- Thank You Section -->
+    <!-- THANK YOU SECTION -->
     <section class="donation-message">
-
         <h2>Thank You for Your Kindness!</h2>
 
         <p>
@@ -124,17 +111,15 @@
             to a community where everyone can enjoy a meal
             with dignity and care.
         </p>
-
     </section>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
     <footer>
-
         <h3>Donate a Meal, Save a Life</h3>
-
         <p>Because sharing a meal means sharing hope.</p>
-
     </footer>
-<script src="js/script.js"></script>
+
+    <script src="js/script.js"></script>
+
 </body>
 </html>
