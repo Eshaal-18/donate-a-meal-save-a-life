@@ -327,9 +327,9 @@ header {
 /DONATIONS PAGE - TABLE/
 
 .donation-table {
-    max-width: 1250px;
+    max-width: 1100px;
     margin: 45px auto;
-    padding: 45px 35px;
+    padding: 35px 30px;
     display: grid;
     background-color: white;
     border-radius: 20px;
