@@ -1038,6 +1038,7 @@ footer {
 /* MOBILE */
 
 @media (max-width: 600px) {
+
     header .navbar {
         flex-direction: column !important;
         justify-content: center !important;
@@ -1051,16 +1052,15 @@ footer {
         text-align: center !important;
     }
 
-   }
-
     header .nav-links {
         justify-content: center !important;
         flex-wrap: wrap !important;
         gap: 5px !important;
     }
 
-        header .nav-links a {
-            font-size: 14px !important;
-            padding: 8px 10px !important;
-        }
+    header .nav-links a {
+        font-size: 14px !important;
+        padding: 8px 10px !important;
+    }
+
 }
