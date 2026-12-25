@@ -1,4 +1,7 @@
+
+/* ============================= */
 /* GENERAL STYLING */
+/* ============================= */
 
 * {
     margin: 0;
@@ -31,7 +34,9 @@ h1, h2, h3 {
 }
 
 
-/*  HEADER AND NAVIGATION SAME ON ALL PAGES */
+/* ============================= */
+/* HEADER AND NAVIGATION */
+/* ============================= */
 
 header {
     background-color: #174c36;
@@ -58,9 +63,9 @@ header {
     margin: 0;
 }
 
-    .logo span {
-        color: #f18a61;
-    }
+.logo span {
+    color: #f18a61;
+}
 
 .nav-links {
     display: flex;
@@ -74,29 +79,31 @@ header {
     gap: 15px;
 }
 
-    .nav-links li {
-        list-style: none;
-    }
+.nav-links li {
+    list-style: none;
+}
 
-    .nav-links a {
-        display: inline-block;
-        text-decoration: none;
-        color: white;
-        font-size: 17px;
-        font-weight: bold;
-        padding: 10px 15px;
-        border-radius: 7px;
-        white-space: nowrap;
-        transition: 0.3s;
-    }
+.nav-links a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 7px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
 
-        .nav-links a:hover {
-            background-color: #e87850;
-            color: white;
-        }
+.nav-links a:hover {
+    background-color: #e87850;
+    color: white;
+}
 
 
+/* ============================= */
 /* COMMON TAGLINE */
+/* ============================= */
 
 .tagline {
     display: inline-block;
@@ -108,7 +115,9 @@ header {
 }
 
 
+/* ============================= */
 /* COMMON BUTTON */
+/* ============================= */
 
 .btn {
     display: inline-block;
@@ -122,13 +131,15 @@ header {
     transition: 0.3s;
 }
 
-    .btn:hover {
-        background-color: #c85d38;
-        transform: translateY(-3px);
-    }
+.btn:hover {
+    background-color: #c85d38;
+    transform: translateY(-3px);
+}
 
 
+/* ============================= */
 /* HOMEPAGE - HERO SECTION */
+/* ============================= */
 
 .hero {
     max-width: 1250px;
@@ -153,9 +164,9 @@ header {
     margin-bottom: 22px;
 }
 
-    .hero h1 span {
-        color: #e87850;
-    }
+.hero h1 span {
+    color: #e87850;
+}
 
 .hero-content p {
     font-size: 16px;
@@ -167,15 +178,19 @@ header {
     min-width: 0;
 }
 
-    .hero-image img {
-        width: 100%;
-        height: 390px;
-        object-fit: cover;
-        object-position: center;
-        border-radius: 18px;
-        box-shadow: 0 10px 25px #00000020;
-    }
+.hero-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px #00000020;
+}
+
+
+/* ============================= */
 /* HOMEPAGE - INTRODUCTION */
+/* ============================= */
 
 .intro {
     max-width: 1250px;
@@ -194,29 +209,32 @@ header {
     min-width: 0;
 }
 
-    .intro-image img {
-        width: 100%;
-        height: 300px;
-        object-fit: cover;
-        border-radius: 15px;
-    }
+.intro-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
 
 .intro-text {
     min-width: 0;
 }
 
-    .intro-text h2 {
-        font-size: 36px;
-        color: #174c36;
-        margin-bottom: 18px;
-    }
+.intro-text h2 {
+    font-size: 36px;
+    color: #174c36;
+    margin-bottom: 18px;
+}
 
-    .intro-text p {
-        color: #58665c;
-        font-size: 16px;
-    }
+.intro-text p {
+    color: #58665c;
+    font-size: 16px;
+}
 
+
+/* ============================= */
 /* HOMEPAGE - MISSION */
+/* ============================= */
 
 .mission {
     max-width: 1250px;
@@ -228,25 +246,27 @@ header {
     text-align: center;
 }
 
-    .mission .tagline {
-        color: #d86d48;
-    }
+.mission .tagline {
+    color: #d86d48;
+}
 
-    .mission h2 {
-        color: #34483c;
-        font-size: 35px;
-        margin-bottom: 18px;
-    }
+.mission h2 {
+    color: #34483c;
+    font-size: 35px;
+    margin-bottom: 18px;
+}
 
-    .mission p {
-        color: #5c2e14;
-        font-size: 16px;
-        max-width: 850px;
-        margin: auto;
-    }
+.mission p {
+    color: #5c2e14;
+    font-size: 16px;
+    max-width: 850px;
+    margin: auto;
+}
 
 
+/* ============================= */
 /* HOMEPAGE - TEAM */
+/* ============================= */
 
 .team {
     max-width: 1250px;
@@ -257,16 +277,16 @@ header {
     text-align: center;
 }
 
-    .team h2 {
-        color: #174c36;
-        font-size: 36px;
-        margin-bottom: 10px;
-    }
+.team h2 {
+    color: #174c36;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
 
-    .team > p {
-        color: #68746a;
-        margin-bottom: 30px;
-    }
+.team > p {
+    color: #68746a;
+    margin-bottom: 30px;
+}
 
 .team-members {
     display: grid;
@@ -284,24 +304,26 @@ header {
     transition: 0.3s;
 }
 
-    .member:hover {
-        transform: translateY(-6px);
-    }
+.member:hover {
+    transform: translateY(-6px);
+}
 
-    .member h3 {
-        color: #174c36;
-        font-size: 18px;
-        margin-bottom: 8px;
-    }
+.member h3 {
+    color: #174c36;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
 
-    .member p {
-        color: #d86d48;
-        font-weight: bold;
-        margin: 0;
-    }
+.member p {
+    color: #d86d48;
+    font-weight: bold;
+    margin: 0;
+}
 
 
+/* ============================= */
 /* COMMON PAGE HEADING */
+/* ============================= */
 
 .page-heading {
     text-align: center;
@@ -310,78 +332,117 @@ header {
     padding: 30px 25px;
 }
 
-    .page-heading h1 {
-        color: #174c36;
-        font-size: 45px;
-        margin-bottom: 15px;
-    }
+.page-heading h1 {
+    color: #174c36;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
 
-    .page-heading p {
-        color: #58665c;
-        font-size: 17px;
-        max-width: 750px;
-        margin: auto;
-    }
+.page-heading p {
+    color: #58665c;
+    font-size: 17px;
+    max-width: 750px;
+    margin: auto;
+}
 
 
-/DONATIONS PAGE - TABLE/
+/* ============================= */
+/* DONATIONS PAGE - TABLE */
+/* ============================= */
 
 .donation-table {
-    max-width: 1100px;
+    width: calc(100% - 40px);
+    max-width: 1050px;
     margin: 45px auto;
     padding: 35px 30px;
-    display: grid;
     background-color: white;
-    border-radius: 20px;
-    box-shadow: 0 6px 25px #0000000d;
+    border-radius: 18px;
+    box-shadow: 0 6px 25px #00000012;
 }
 
 .table-heading {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
-    .table-heading h2 {
-        color: #174c36;
-        font-size: 30px;
-        margin-bottom: 10px;
-    }
+.table-heading h2 {
+    color: #174c36;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
 
-    .table-heading p {
-        color: #68746a;
-        font-size: 15px;
-    }
+.table-heading p {
+    color: #68746a;
+    font-size: 15px;
+}
+
+/* TABLE CONTAINER */
 
 .table-container {
     width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
     overflow-x: auto;
-    border-radius: 12px;
+    border: 2px solid #174c36;
+    border-radius: 10px;
 }
+
+/* TABLE */
 
 .donation-table table {
     width: 100%;
+    min-width: 620px;
     border-collapse: collapse;
+    table-layout: fixed;
     background-color: white;
-    min-width: 600px;
 }
+
+/* TABLE HEADINGS */
 
 .donation-table th {
     background-color: #174c36;
     color: white;
-    padding: 17px 15px;
+    padding: 13px 12px;
     text-align: left;
-    font-size: 16px;
+    font-size: 15px;
+    border: 1px solid #174c36;
 }
+
+/* TABLE CELLS */
 
 .donation-table td {
-    padding: 17px 15px;
-    color: #46564a;
-    font-size: 15px;
-    border-bottom: 1px solid #e8eee7;
+    padding: 12px;
+    color: #34483c;
+    font-size: 14px;
+    border: 1px solid #aabdaf;
 }
 
+/* COLUMN WIDTHS */
+
+.donation-table th:nth-child(1),
+.donation-table td:nth-child(1) {
+    width: 12%;
+}
+
+.donation-table th:nth-child(2),
+.donation-table td:nth-child(2) {
+    width: 20%;
+}
+
+.donation-table th:nth-child(3),
+.donation-table td:nth-child(3) {
+    width: 20%;
+}
+
+.donation-table th:nth-child(4),
+.donation-table td:nth-child(4) {
+    width: 48%;
+}
+
+/* ALTERNATE ROW COLORS */
+
 .donation-table tbody tr:nth-child(even) {
-    background-color: #f4f8f1;
+    background-color: #f1f6ef;
 }
 
 .donation-table tbody tr:hover {
@@ -394,14 +455,19 @@ header {
     color: #174c36;
 }
 
+/* TABLE NOTE */
+
 .table-note {
     text-align: center;
     color: #788278;
     font-size: 14px;
-    margin-top: 22px;
+    margin-top: 20px;
 }
 
-/*  DONATION MESSAGE */
+
+/* ============================= */
+/* DONATION MESSAGE */
+/* ============================= */
 
 .donation-message {
     max-width: 1150px;
@@ -412,25 +478,27 @@ header {
     text-align: center;
 }
 
-    .donation-message .tagline {
-        color: #ffb18c;
-    }
+.donation-message .tagline {
+    color: #ffb18c;
+}
 
-    .donation-message h2 {
-        color: white;
-        font-size: 35px;
-        margin-bottom: 15px;
-    }
+.donation-message h2 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
 
-    .donation-message p {
-        color: #e6eee8;
-        font-size: 16px;
-        max-width: 700px;
-        margin: 0 auto 28px;
-    }
+.donation-message p {
+    color: #e6eee8;
+    font-size: 16px;
+    max-width: 700px;
+    margin: 0 auto 28px;
+}
 
 
-/ABOUT PAGE/
+/* ============================= */
+/* ABOUT PAGE */
+/* ============================= */
 
 /* HOW IT STARTED */
 
@@ -447,146 +515,148 @@ header {
     text-align: center;
 }
 
-    .page-heading + .intro .intro-text {
-        max-width: 900px;
-        margin: auto;
-    }
+.page-heading + .intro .intro-text {
+    max-width: 900px;
+    margin: auto;
+}
 
-    .page-heading + .intro .tagline {
-        color: #bd6746;
-    }
+.page-heading + .intro .tagline {
+    color: #bd6746;
+}
 
-    .page-heading + .intro .intro-text h2 {
-        color: #174c36;
-        font-size: 32px;
-        margin-bottom: 15px;
-    }
+.page-heading + .intro .intro-text h2 {
+    color: #174c36;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
 
-    .page-heading + .intro .intro-text p {
-        color: #526257;
-        font-size: 16px;
-    }
+.page-heading + .intro .intro-text p {
+    color: #526257;
+    font-size: 16px;
+}
 
 
-    /* OUR VISION */
+/* OUR VISION */
 
-    .page-heading + .intro + .mission {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: calc(100% - 50px);
-        max-width: 1250px;
-        min-height: 220px;
-        margin: 35px auto;
-        padding: 45px 55px;
-        background-color: #8cd5f5;
-        border-radius: 18px;
-        text-align: center;
-        box-shadow: 0 6px 20px #0000000c;
-    }
+.page-heading + .intro + .mission {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 50px);
+    max-width: 1250px;
+    min-height: 220px;
+    margin: 35px auto;
+    padding: 45px 55px;
+    background-color: #8cd5f5;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 6px 20px #0000000c;
+}
 
-        .page-heading + .intro + .mission .mission-content {
-            max-width: 900px;
-        }
+.page-heading + .intro + .mission .mission-content {
+    max-width: 900px;
+}
 
-        .page-heading + .intro + .mission .tagline {
-            color: #fcfd00;
-        }
+.page-heading + .intro + .mission .tagline {
+    color: #fcfd00;
+}
 
-        .page-heading + .intro + .mission h2 {
-            color: #5c2e14;
-            font-size: 32px;
-            margin-bottom: 15px;
-        }
+.page-heading + .intro + .mission h2 {
+    color: #5c2e14;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
 
 .page-heading + .intro + .mission p {
-            color: #2c2e2c;
-            font-size: 16px;
-        }
+    color: #2c2e2c;
+    font-size: 16px;
+}
 
 
-        /* WHAT WE BELIEVE */
+/* WHAT WE BELIEVE */
 
-        .page-heading + .intro + .mission + .intro {
-            display: block;
-            width: calc(100% - 50px);
-            max-width: 1250px;
-            min-height: 220px;
-            margin: 35px auto;
-            padding: 45px 55px;
-            background-color: #e6efe7;
-            border-radius: 18px;
-            box-shadow: 0 6px 20px #0000000c;
-            text-align: center;
-        }
+.page-heading + .intro + .mission + .intro {
+    display: block;
+    width: calc(100% - 50px);
+    max-width: 1250px;
+    min-height: 220px;
+    margin: 35px auto;
+    padding: 45px 55px;
+    background-color: #e6efe7;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px #0000000c;
+    text-align: center;
+}
 
-            .page-heading + .intro + .mission + .intro .intro-text {
-                max-width: 900px;
-                margin: auto;
-            }
+.page-heading + .intro + .mission + .intro .intro-text {
+    max-width: 900px;
+    margin: auto;
+}
 
-            .page-heading + .intro + .mission + .intro .tagline {
-                color: #bd6746;
-            }
+.page-heading + .intro + .mission + .intro .tagline {
+    color: #bd6746;
+}
 
-            .page-heading + .intro + .mission + .intro .intro-text h2 {
-                color: #174c36;
-                font-size: 32px;
-                margin-bottom: 15px;
-            }
+.page-heading + .intro + .mission + .intro .intro-text h2 {
+    color: #174c36;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
 
-            .page-heading + .intro + .mission + .intro .intro-text p {
-                color: #526257;
-                font-size: 16px;
-            }
-   /* ABOUT PAGE CALL TO ACTION */
-
-            .page-heading + .intro + .mission + .intro + .donation-message {
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                width: calc(100% - 50px);
-                max-width: 1250px;
-                min-height: 220px;
-                margin: 35px auto 50px;
-                padding: 45px 55px;
-                background-color: #c96d4b;
-                border-radius: 18px;
-                text-align: center;
-                box-shadow: 0 6px 20px #0000000c;
-            }
-
-                .page-heading + .intro + .mission + .intro + .donation-message .tagline {
-                    color: #fff0df;
-                }
-
-                .page-heading + .intro + .mission + .intro + .donation-message h2 {
-                    color: white;
-                    font-size: 32px;
-                    margin-bottom: 15px;
-                }
-
-                .page-heading + .intro + .mission + .intro + .donation-message p {
-                    color: #fff5ed;
-                    font-size: 16px;
-                    max-width: 800px;
-                    margin: 0 auto 22px;
-                }
-
-                .page-heading + .intro + .mission + .intro + .donation-message .btn {
-                    background-color: #174c36;
-                    color: white;
-                }
-
-                    .page-heading + .intro + .mission + .intro + .donation-message .btn:hover {
-                        background-color: #103a29;
-                    }
+.page-heading + .intro + .mission + .intro .intro-text p {
+    color: #526257;
+    font-size: 16px;
+}
 
 
-/*  DONATION FORM PAGE */
+/* ABOUT PAGE CALL TO ACTION */
 
-/* FORM SECTION */
+.page-heading + .intro + .mission + .intro + .donation-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 50px);
+    max-width: 1250px;
+    min-height: 220px;
+    margin: 35px auto 50px;
+    padding: 45px 55px;
+    background-color: #c96d4b;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 6px 20px #0000000c;
+}
+
+.page-heading + .intro + .mission + .intro + .donation-message .tagline {
+    color: #fff0df;
+}
+
+.page-heading + .intro + .mission + .intro + .donation-message h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.page-heading + .intro + .mission + .intro + .donation-message p {
+    color: #fff5ed;
+    font-size: 16px;
+    max-width: 800px;
+    margin: 0 auto 22px;
+}
+
+.page-heading + .intro + .mission + .intro + .donation-message .btn {
+    background-color: #174c36;
+    color: white;
+}
+
+.page-heading + .intro + .mission + .intro + .donation-message .btn:hover {
+    background-color: #103a29;
+}
+
+
+/* ============================= */
+/* DONATION FORM PAGE */
+/* ============================= */
 
 .donation-form {
     width: 100%;
@@ -594,65 +664,67 @@ header {
     text-align: center;
 }
 
-    .donation-form h2 {
-        color: #174c36;
-        font-size: 32px;
-        text-align: center;
-        margin: 0 auto 25px;
-    }
+.donation-form h2 {
+    color: #174c36;
+    font-size: 32px;
+    text-align: center;
+    margin: 0 auto 25px;
+}
 
-    /* FORM CARD */
+/* FORM CARD */
 
-    .donation-form form {
-        width: 100%;
-        max-width: 650px;
-        margin: 0 auto;
-        padding: 35px;
-        background-color: white;
-        border-radius: 18px;
-        box-shadow: 0 8px 25px #00000012;
-        text-align: left;
-    }
+.donation-form form {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #00000012;
+    text-align: left;
+}
 
-        /* FORM LABELS */
+/* FORM LABELS */
 
-        .donation-form form label {
-            display: block;
-            color: #174c36;
-            font-size: 15px;
-            font-weight: bold;
-            margin: 12px 0 6px;
-        }
+.donation-form form label {
+    display: block;
+    color: #174c36;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
 
-    /* INPUTS, SELECT AND TEXTAREA */
+/* INPUTS, SELECT AND TEXTAREA */
 
-    .donation-form input:not([type="radio"]),
-    .donation-form select,
-    .donation-form textarea {
-        width: 100%;
-        padding: 13px 14px;
-        border: 1px solid #cbd5cc;
-        border-radius: 8px;
-        background-color: #fffdfa;
-        color: #34483c;
-        font-family: Arial, sans-serif;
-        font-size: 15px;
-        margin-bottom: 12px;
-        transition: 0.3s;
-    }
+.donation-form input:not([type="radio"]),
+.donation-form select,
+.donation-form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5cc;
+    border-radius: 8px;
+    background-color: #fffdfa;
+    color: #34483c;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
 
-        .donation-form input:focus,
-        .donation-form select:focus,
-        .donation-form textarea:focus {
-            outline: none;
-            border-color: #57946b;
-            box-shadow: 0 0 0 3px #174c3615;
-        }
+.donation-form input:focus,
+.donation-form select:focus,
+.donation-form textarea:focus {
+    outline: none;
+    border-color: #57946b;
+    box-shadow: 0 0 0 3px #174c3615;
+}
 
-    .donation-form textarea {
-        min-height: 110px;
-        resize: vertical;
-    }
+.donation-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+
 /* DONATION TYPE */
 
 .donation-type-heading {
@@ -668,14 +740,14 @@ header {
     margin-bottom: 18px;
 }
 
-    .donation-form .radio-options label {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin: 0;
-        font-weight: normal;
-        color: #526257;
-    }
+.donation-form .radio-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: normal;
+    color: #526257;
+}
 
 .donation-form input[type="radio"] {
     accent-color: #174c36;
@@ -683,6 +755,7 @@ header {
     height: 16px;
     margin: 0;
 }
+
 
 /* SUBMIT BUTTON */
 
@@ -701,10 +774,11 @@ header {
     transition: 0.3s;
 }
 
-    .donation-form button:hover {
-        background-color: #c85d38;
-        transform: translateY(-2px);
-    }
+.donation-form button:hover {
+    background-color: #c85d38;
+    transform: translateY(-2px);
+}
+
 
 /* THANK YOU SECTION ON FORM PAGE */
 
@@ -717,20 +791,22 @@ header {
     text-align: center;
 }
 
-    .donation-form + .donation-message h2 {
-        color: #174c36;
-        font-size: 30px;
-        margin-bottom: 12px;
-    }
+.donation-form + .donation-message h2 {
+    color: #174c36;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
 
-    .donation-form + .donation-message p {
-        color: #526257;
-        max-width: 750px;
-        margin: auto;
-    }
+.donation-form + .donation-message p {
+    color: #526257;
+    max-width: 750px;
+    margin: auto;
+}
 
 
-/* FOOTER  */
+/* ============================= */
+/* FOOTER */
+/* ============================= */
 
 footer {
     background-color: #174c36;
@@ -740,15 +816,15 @@ footer {
     margin-top: 50px;
 }
 
-    footer h3 {
-        color: white;
-        font-size: 23px;
-        margin-bottom: 8px;
-    }
+footer h3 {
+    color: white;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
 
-    footer p {
-        margin-bottom: 5px;
-    }
+footer p {
+    margin-bottom: 5px;
+}
 
 .copyright {
     color: #c8d8cd;
@@ -757,7 +833,9 @@ footer {
 }
 
 
-/*  TABLET RESPONSIVENESS */
+/* ============================= */
+/* TABLET RESPONSIVENESS */
+/* ============================= */
 
 @media (max-width: 900px) {
 
@@ -774,10 +852,10 @@ footer {
         gap: 5px;
     }
 
-        .nav-links a {
-            font-size: 15px;
-            padding: 9px 10px;
-        }
+    .nav-links a {
+        font-size: 15px;
+        padding: 9px 10px;
+    }
 
     .hero {
         margin: 25px auto;
@@ -785,9 +863,9 @@ footer {
         padding: 30px;
     }
 
-        .hero h1 {
-            font-size: 42px;
-        }
+    .hero h1 {
+        font-size: 42px;
+    }
 
     .hero-image img {
         height: 350px;
@@ -820,12 +898,13 @@ footer {
         margin-top: 35px;
     }
 
-        .page-heading h1 {
-            font-size: 36px;
-        }
+    .page-heading h1 {
+        font-size: 36px;
+    }
 
     .donation-table {
-        margin: 25px 15px 45px;
+        width: calc(100% - 40px);
+        margin: 25px auto 45px;
         padding: 25px;
     }
 
@@ -833,7 +912,8 @@ footer {
         margin: 40px 15px;
         padding: 40px 25px;
     }
-      /* ABOUT PAGE */
+
+    /* ABOUT PAGE */
 
     .page-heading + .intro,
     .page-heading + .intro + .mission,
@@ -853,7 +933,9 @@ footer {
 }
 
 
+/* ============================= */
 /* MOBILE RESPONSIVENESS */
+/* ============================= */
 
 @media (max-width: 600px) {
 
@@ -868,6 +950,7 @@ footer {
     .logo {
         font-size: 25px;
         text-align: center;
+        white-space: normal;
     }
 
     .nav-links {
@@ -879,18 +962,18 @@ footer {
         gap: 5px;
     }
 
-        .nav-links a {
-            font-size: 14px;
-            padding: 8px 10px;
-        }
+    .nav-links a {
+        font-size: 14px;
+        padding: 8px 10px;
+    }
 
     .hero {
         padding: 25px 20px;
     }
 
-        .hero h1 {
-            font-size: 35px;
-        }
+    .hero h1 {
+        font-size: 35px;
+    }
 
     .hero-image img {
         height: 250px;
@@ -914,27 +997,35 @@ footer {
         font-size: 15px;
     }
 
+    /* DONATION TABLE MOBILE */
+
     .donation-table {
-        padding: 18px 12px;
+        width: calc(100% - 25px);
+        padding: 22px 12px;
+        margin: 25px auto;
+    }
+
+    .table-container {
+        max-width: 100%;
     }
 
     .table-heading h2 {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     .donation-table th,
     .donation-table td {
-        padding: 12px;
-        font-size: 13px;
+        padding: 10px;
+        font-size: 12px;
     }
 
     .donation-message {
         padding: 35px 20px;
     }
 
-        .donation-message h2 {
-            font-size: 27px;
-        }
+    .donation-message h2 {
+        font-size: 27px;
+    }
 
     footer {
         padding: 28px 15px;
@@ -952,19 +1043,19 @@ footer {
         margin: 20px auto;
     }
 
-        .page-heading + .intro .intro-text h2,
-        .page-heading + .intro + .mission h2,
-        .page-heading + .intro + .mission + .intro .intro-text h2,
-        .page-heading + .intro + .mission + .intro + .donation-message h2 {
-            font-size: 25px;
-        }
+    .page-heading + .intro .intro-text h2,
+    .page-heading + .intro + .mission h2,
+    .page-heading + .intro + .mission + .intro .intro-text h2,
+    .page-heading + .intro + .mission + .intro + .donation-message h2 {
+        font-size: 25px;
+    }
 
-        .page-heading + .intro .intro-text p,
-        .page-heading + .intro + .mission p,
-        .page-heading + .intro + .mission + .intro .intro-text p,
-        .page-heading + .intro + .mission + .intro + .donation-message p {
-            font-size: 15px;
-        }
+    .page-heading + .intro .intro-text p,
+    .page-heading + .intro + .mission p,
+    .page-heading + .intro + .mission + .intro .intro-text p,
+    .page-heading + .intro + .mission + .intro + .donation-message p {
+        font-size: 15px;
+    }
 
     /* FORM PAGE */
 
@@ -972,24 +1063,28 @@ footer {
         padding: 10px 15px 30px;
     }
 
-        .donation-form h2 {
-            font-size: 27px;
-        }
+    .donation-form h2 {
+        font-size: 27px;
+    }
 
-        .donation-form form {
-            padding: 22px 18px;
-        }
+    .donation-form form {
+        padding: 22px 18px;
+    }
 
-        .donation-form .radio-options {
-            flex-direction: column;
-            gap: 12px;
-        }
+    .donation-form .radio-options {
+        flex-direction: column;
+        gap: 12px;
+    }
 
-        .donation-form + .donation-message {
-            padding: 30px 20px;
-        }
+    .donation-form + .donation-message {
+        padding: 30px 20px;
+    }
 }
+
+
+/* ============================= */
 /* SMALL MOBILE RESPONSIVENESS */
+/* ============================= */
 
 @media (max-width: 380px) {
 
@@ -1001,19 +1096,23 @@ footer {
         gap: 3px;
     }
 
-        .nav-links a {
-            font-size: 12px;
-            padding: 7px;
-        }
+    .nav-links a {
+        font-size: 12px;
+        padding: 7px;
+    }
 
     .hero h1 {
         font-size: 30px;
     }
 }
 
-/* TABLET */
+
+/* ============================= */
+/* HEADER RESPONSIVENESS */
+/* ============================= */
 
 @media (max-width: 900px) {
+
     header .navbar {
         padding: 20px 25px !important;
         min-height: 90px !important;
@@ -1028,14 +1127,11 @@ footer {
         gap: 5px !important;
     }
 
-        header .nav-links a {
-            font-size: 15px !important;
-            padding: 9px 10px !important;
-        }
+    header .nav-links a {
+        font-size: 15px !important;
+        padding: 9px 10px !important;
+    }
 }
-
-
-/* MOBILE */
 
 @media (max-width: 600px) {
 
@@ -1062,5 +1158,5 @@ footer {
         font-size: 14px !important;
         padding: 8px 10px !important;
     }
-
 }
+
