@@ -494,7 +494,16 @@ header {
     max-width: 700px;
     margin: 0 auto 28px;
 }
+.page-heading + .intro .intro-text {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
 
+.page-heading + .intro .intro-text h2,
+.page-heading + .intro .intro-text p {
+    text-align: center;
+}
 
 /* ============================= */
 /* ABOUT PAGE */
