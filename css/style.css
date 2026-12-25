@@ -1,5 +1,3 @@
-body {background: pink !important;
-     }
 /* GENERAL STYLING */
 
 * {
@@ -1065,7 +1063,4 @@ footer {
             font-size: 14px !important;
             padding: 8px 10px !important;
         }
-}
-body {
-    background-color: pink !important;
 }
