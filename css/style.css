@@ -1169,3 +1169,48 @@ footer p {
     }
 }
 
+
+/* FIX MOBILE HORIZONTAL PAGE MOVEMENT */
+
+@media (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Keep donation section inside phone screen */
+    .donation-table {
+        width: calc(100% - 25px);
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        box-sizing: border-box;
+    }
+
+    /* Keep table scrolling inside its own container */
+    .table-container {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        box-sizing: border-box;
+    }
+
+    .donation-table table {
+        min-width: 620px;
+    }
+
+    /* Prevent other sections from exceeding screen width */
+    .donation-message,
+    .donation-form,
+    .page-heading {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
