@@ -1,6 +1,13 @@
-/* ============================= */
-/* GENERAL STYLING */
-/* ============================= */
+
+/* =========================================
+   DONATE A MEAL | SHARE HOPE
+   COMPLETE UPDATED WEBSITE CSS
+========================================= */
+
+
+/* =========================================
+   1. GENERAL STYLING
+========================================= */
 
 * {
     margin: 0;
@@ -10,9 +17,11 @@
 
 html {
     scroll-behavior: smooth;
+    width: 100%;
 }
 
 body {
+    width: 100%;
     font-family: Arial, sans-serif;
     background-color: #fff9f0;
     color: #34483c;
@@ -22,6 +31,7 @@ body {
 img {
     display: block;
     max-width: 100%;
+    height: auto;
 }
 
 section {
@@ -33,9 +43,9 @@ h1, h2, h3 {
 }
 
 
-/* ============================= */
-/* HEADER AND NAVIGATION */
-/* ============================= */
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
 
 header {
     background-color: #174c36;
@@ -100,9 +110,9 @@ header {
 }
 
 
-/* ============================= */
-/* COMMON TAGLINE */
-/* ============================= */
+/* =========================================
+   3. COMMON TAGLINE
+========================================= */
 
 .tagline {
     display: inline-block;
@@ -114,9 +124,9 @@ header {
 }
 
 
-/* ============================= */
-/* COMMON BUTTON */
-/* ============================= */
+/* =========================================
+   4. COMMON BUTTON
+========================================= */
 
 .btn {
     display: inline-block;
@@ -136,11 +146,12 @@ header {
 }
 
 
-/* ============================= */
-/* HOMEPAGE - HERO SECTION */
-/* ============================= */
+/* =========================================
+   5. HOMEPAGE - HERO SECTION
+========================================= */
 
 .hero {
+    width: calc(100% - 50px);
     max-width: 1250px;
     margin: 45px auto;
     padding: 45px 35px;
@@ -152,7 +163,8 @@ header {
     gap: 45px;
 }
 
-.hero-content {
+.hero-content,
+.hero-image {
     min-width: 0;
 }
 
@@ -173,10 +185,6 @@ header {
     margin-bottom: 30px;
 }
 
-.hero-image {
-    min-width: 0;
-}
-
 .hero-image img {
     width: 100%;
     height: 390px;
@@ -187,11 +195,12 @@ header {
 }
 
 
-/* ============================= */
-/* HOMEPAGE - INTRODUCTION */
-/* ============================= */
+/* =========================================
+   6. HOMEPAGE - INTRODUCTION
+========================================= */
 
 .intro {
+    width: calc(100% - 50px);
     max-width: 1250px;
     margin: 45px auto;
     padding: 45px 35px;
@@ -204,7 +213,8 @@ header {
     box-shadow: 0 6px 25px #0000000c;
 }
 
-.intro-image {
+.intro-image,
+.intro-text {
     min-width: 0;
 }
 
@@ -213,10 +223,6 @@ header {
     height: 300px;
     object-fit: cover;
     border-radius: 15px;
-}
-
-.intro-text {
-    min-width: 0;
 }
 
 .intro-text h2 {
@@ -231,11 +237,12 @@ header {
 }
 
 
-/* ============================= */
-/* HOMEPAGE - MISSION */
-/* ============================= */
+/* =========================================
+   7. HOMEPAGE - MISSION
+========================================= */
 
 .mission {
+    width: calc(100% - 50px);
     max-width: 1250px;
     margin: 45px auto;
     padding: 45px 35px;
@@ -263,11 +270,12 @@ header {
 }
 
 
-/* ============================= */
-/* HOMEPAGE - TEAM */
-/* ============================= */
+/* =========================================
+   8. HOMEPAGE - TEAM
+========================================= */
 
 .team {
+    width: calc(100% - 50px);
     max-width: 1250px;
     margin: 45px auto;
     padding: 45px 35px;
@@ -320,15 +328,16 @@ header {
 }
 
 
-/* ============================= */
-/* COMMON PAGE HEADING */
-/* ============================= */
+/* =========================================
+   9. COMMON PAGE HEADING
+========================================= */
 
 .page-heading {
-    text-align: center;
+    width: 100%;
     max-width: 900px;
     margin: 55px auto 35px;
     padding: 30px 25px;
+    text-align: center;
 }
 
 .page-heading h1 {
@@ -345,9 +354,9 @@ header {
 }
 
 
-/* ============================= */
-/* DONATIONS PAGE - TABLE */
-/* ============================= */
+/* =========================================
+   10. DONATIONS PAGE - TABLE
+========================================= */
 
 .donation-table {
     width: calc(100% - 40px);
@@ -375,8 +384,6 @@ header {
     font-size: 15px;
 }
 
-/* TABLE CONTAINER */
-
 .table-container {
     width: 100%;
     max-width: 850px;
@@ -386,8 +393,6 @@ header {
     border-radius: 10px;
 }
 
-/* TABLE */
-
 .donation-table table {
     width: 100%;
     min-width: 620px;
@@ -395,8 +400,6 @@ header {
     table-layout: fixed;
     background-color: white;
 }
-
-/* TABLE HEADINGS */
 
 .donation-table th {
     background-color: #174c36;
@@ -407,16 +410,12 @@ header {
     border: 1px solid #174c36;
 }
 
-/* TABLE CELLS */
-
 .donation-table td {
     padding: 12px;
     color: #34483c;
     font-size: 14px;
     border: 1px solid #aabdaf;
 }
-
-/* COLUMN WIDTHS */
 
 .donation-table th:nth-child(1),
 .donation-table td:nth-child(1) {
@@ -438,8 +437,6 @@ header {
     width: 48%;
 }
 
-/* ALTERNATE ROW COLORS */
-
 .donation-table tbody tr:nth-child(even) {
     background-color: #f1f6ef;
 }
@@ -454,8 +451,6 @@ header {
     color: #174c36;
 }
 
-/* TABLE NOTE */
-
 .table-note {
     text-align: center;
     color: #788278;
@@ -464,11 +459,12 @@ header {
 }
 
 
-/* ============================= */
-/* DONATION MESSAGE */
-/* ============================= */
+/* =========================================
+   11. DONATION MESSAGE
+========================================= */
 
 .donation-message {
+    width: calc(100% - 50px);
     max-width: 1150px;
     margin: 60px auto;
     padding: 55px 35px;
@@ -494,6 +490,11 @@ header {
     margin: 0 auto 28px;
 }
 
+
+/* =========================================
+   12. ABOUT PAGE
+========================================= */
+
 /* CENTER ABOUT STORY TEXT */
 
 .page-heading + .intro .intro-text {
@@ -507,10 +508,6 @@ header {
     text-align: center;
 }
 
-
-/* ============================= */
-/* ABOUT PAGE */
-/* ============================= */
 
 /* HOW IT STARTED */
 
@@ -666,9 +663,9 @@ header {
 }
 
 
-/* ============================= */
-/* DONATION FORM PAGE */
-/* ============================= */
+/* =========================================
+   13. DONATION FORM PAGE
+========================================= */
 
 .donation-form {
     width: 100%;
@@ -683,8 +680,6 @@ header {
     margin: 0 auto 25px;
 }
 
-/* FORM CARD */
-
 .donation-form form {
     width: 100%;
     max-width: 650px;
@@ -696,8 +691,6 @@ header {
     text-align: left;
 }
 
-/* FORM LABELS */
-
 .donation-form form label {
     display: block;
     color: #174c36;
@@ -706,12 +699,12 @@ header {
     margin: 12px 0 6px;
 }
 
-/* INPUTS, SELECT AND TEXTAREA */
-
 .donation-form input:not([type="radio"]),
 .donation-form select,
 .donation-form textarea {
+    display: block;
     width: 100%;
+    min-width: 0;
     padding: 13px 14px;
     border: 1px solid #cbd5cc;
     border-radius: 8px;
@@ -792,9 +785,10 @@ header {
 }
 
 
-/* THANK YOU SECTION ON FORM PAGE */
+/* THANK YOU SECTION */
 
 .donation-form + .donation-message {
+    width: calc(100% - 50px);
     max-width: 1150px;
     margin: 25px auto 55px;
     padding: 45px 30px;
@@ -816,11 +810,12 @@ header {
 }
 
 
-/* ============================= */
-/* FOOTER */
-/* ============================= */
+/* =========================================
+   14. FOOTER
+========================================= */
 
 footer {
+    width: 100%;
     background-color: #174c36;
     color: white;
     text-align: center;
@@ -845,11 +840,11 @@ footer p {
 }
 
 
-/* ============================= */
-/* TABLET RESPONSIVENESS */
-/* ============================= */
+/* =========================================
+   15. TABLET RESPONSIVENESS
+========================================= */
 
-@media (max-width: 900px) {
+@media screen and (max-width: 900px) {
 
     .navbar {
         padding: 20px 25px;
@@ -884,16 +879,14 @@ footer p {
     }
 
     .intro {
-        margin: 40px 15px;
-        width: auto;
+        margin: 40px auto;
         grid-template-columns: 1fr;
         gap: 25px;
         padding: 25px;
     }
 
     .mission {
-        margin: 40px 15px;
-        width: auto;
+        margin: 40px auto;
         padding: 40px 25px;
     }
 
@@ -921,7 +914,8 @@ footer p {
     }
 
     .donation-message {
-        margin: 40px 15px;
+        width: calc(100% - 40px);
+        margin: 40px auto;
         padding: 40px 25px;
     }
 
@@ -940,290 +934,15 @@ footer p {
     /* FORM PAGE */
 
     .donation-form + .donation-message {
-        margin: 25px 15px 45px;
+        width: calc(100% - 40px);
+        margin: 25px auto 45px;
     }
 }
 
 
-/* ============================= */
-/* MOBILE RESPONSIVENESS */
-/* ============================= */
-
-@media (max-width: 600px) {
-
-    .navbar {
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        padding: 20px 12px;
-        gap: 15px;
-    }
-
-    .logo {
-        font-size: 25px;
-        text-align: center;
-        white-space: normal;
-    }
-
-    .nav-links {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 5px;
-    }
-
-    .nav-links a {
-        font-size: 14px;
-        padding: 8px 10px;
-    }
-
-    .hero {
-        padding: 25px 20px;
-    }
-
-    .hero h1 {
-        font-size: 35px;
-    }
-
-    .hero-image img {
-        height: 250px;
-    }
-
-    .intro-image img {
-        height: 240px;
-    }
-
-    .intro-text h2,
-    .mission h2,
-    .team h2 {
-        font-size: 28px;
-    }
-
-    .page-heading h1 {
-        font-size: 30px;
-    }
-
-    .page-heading p {
-        font-size: 15px;
-    }
-
-    /* DONATION TABLE MOBILE */
-
-    .donation-table {
-        width: calc(100% - 25px);
-        padding: 22px 12px;
-        margin: 25px auto;
-    }
-
-    .table-container {
-        max-width: 100%;
-    }
-
-    .table-heading h2 {
-        font-size: 23px;
-    }
-
-    .donation-table th,
-    .donation-table td {
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .donation-message {
-        padding: 35px 20px;
-    }
-
-    .donation-message h2 {
-        font-size: 27px;
-    }
-
-    footer {
-        padding: 28px 15px;
-    }
-
-    /* ABOUT PAGE */
-
-    .page-heading + .intro,
-    .page-heading + .intro + .mission,
-    .page-heading + .intro + .mission + .intro,
-    .page-heading + .intro + .mission + .intro + .donation-message {
-        width: calc(100% - 30px);
-        min-height: 0;
-        padding: 30px 20px;
-        margin: 20px auto;
-    }
-
-    .page-heading + .intro .intro-text h2,
-    .page-heading + .intro + .mission h2,
-    .page-heading + .intro + .mission + .intro .intro-text h2,
-    .page-heading + .intro + .mission + .intro + .donation-message h2 {
-        font-size: 25px;
-    }
-
-    .page-heading + .intro .intro-text p,
-    .page-heading + .intro + .mission p,
-    .page-heading + .intro + .mission + .intro .intro-text p,
-    .page-heading + .intro + .mission + .intro + .donation-message p {
-        font-size: 15px;
-    }
-
-    /* FORM PAGE */
-
-    .donation-form {
-        padding: 10px 15px 30px;
-    }
-
-    .donation-form h2 {
-        font-size: 27px;
-    }
-
-    .donation-form form {
-        padding: 22px 18px;
-    }
-
-    .donation-form .radio-options {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .donation-form + .donation-message {
-        padding: 30px 20px;
-    }
-}
-
-
-/* ============================= */
-/* SMALL MOBILE RESPONSIVENESS */
-/* ============================= */
-
-@media (max-width: 380px) {
-
-    .logo {
-        font-size: 23px;
-    }
-
-    .nav-links {
-        gap: 3px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-        padding: 7px;
-    }
-
-    .hero h1 {
-        font-size: 30px;
-    }
-}
-
-
-/* ============================= */
-/* HEADER RESPONSIVENESS */
-/* ============================= */
-
-@media (max-width: 900px) {
-
-    header .navbar {
-        padding: 20px 25px !important;
-        min-height: 90px !important;
-        gap: 15px !important;
-    }
-
-    header .logo {
-        font-size: 27px !important;
-    }
-
-    header .nav-links {
-        gap: 5px !important;
-    }
-
-    header .nav-links a {
-        font-size: 15px !important;
-        padding: 9px 10px !important;
-    }
-}
-
-@media (max-width: 600px) {
-
-    header .navbar {
-        flex-direction: column !important;
-        justify-content: center !important;
-        min-height: auto !important;
-        padding: 20px 12px !important;
-        gap: 15px !important;
-    }
-
-    header .logo {
-        font-size: 25px !important;
-        text-align: center !important;
-    }
-
-    header .nav-links {
-        justify-content: center !important;
-        flex-wrap: wrap !important;
-        gap: 5px !important;
-    }
-
-    header .nav-links a {
-        font-size: 14px !important;
-        padding: 8px 10px !important;
-    }
-}
-
-
-/* FIX MOBILE HORIZONTAL PAGE MOVEMENT */
-
-@media (max-width: 600px) {
-
-    html,
-    body {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
-    }
-
-    /* Keep donation section inside phone screen */
-    .donation-table {
-        width: calc(100% - 25px);
-        max-width: 100%;
-        margin-left: auto;
-        margin-right: auto;
-        box-sizing: border-box;
-    }
-
-    /* Keep table scrolling inside its own container */
-    .table-container {
-        width: 100%;
-        max-width: 100%;
-        overflow-x: auto;
-        box-sizing: border-box;
-    }
-
-    .donation-table table {
-        min-width: 620px;
-    }
-
-    /* Prevent other sections from exceeding screen width */
-    .donation-message,
-    .donation-form,
-    .page-heading {
-        max-width: 100%;
-        box-sizing: border-box;
-    }
-
-    img {
-        max-width: 100%;
-    }
-}
-
-
-/* =====================================================
-   FINAL MOBILE RESPONSIVENESS FIX
-   Keeps desktop/tablet styling and fits the full table
-   inside narrow phone screens.
-===================================================== */
+/* =========================================
+   16. MOBILE RESPONSIVENESS
+========================================= */
 
 @media screen and (max-width: 600px) {
 
@@ -1244,6 +963,7 @@ footer p {
         max-width: 100%;
     }
 
+
     /* HEADER */
 
     header .navbar {
@@ -1252,13 +972,13 @@ footer p {
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        padding: 18px 10px !important;
-        gap: 12px !important;
+        padding: 18px 10px;
+        gap: 12px;
     }
 
     header .logo {
         max-width: 100%;
-        font-size: 24px !important;
+        font-size: 24px;
         text-align: center;
         white-space: normal;
     }
@@ -1267,13 +987,14 @@ footer p {
         width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 3px !important;
+        gap: 3px;
     }
 
     header .nav-links a {
-        font-size: 13px !important;
-        padding: 7px 8px !important;
+        font-size: 13px;
+        padding: 7px 8px;
     }
+
 
     /* PAGE HEADING */
 
@@ -1292,7 +1013,59 @@ footer p {
         font-size: 15px;
     }
 
-    /* DONATION TABLE CARD */
+
+    /* HOMEPAGE */
+
+    .hero {
+        width: calc(100% - 28px);
+        margin: 25px auto;
+        padding: 25px 18px;
+        gap: 22px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .intro {
+        width: calc(100% - 28px);
+        margin: 25px auto;
+        padding: 22px 16px;
+        gap: 20px;
+    }
+
+    .intro-image img {
+        height: 240px;
+    }
+
+    .intro-text h2,
+    .mission h2,
+    .team h2 {
+        font-size: 28px;
+    }
+
+    .mission {
+        width: calc(100% - 28px);
+        margin: 25px auto;
+        padding: 30px 18px;
+    }
+
+    .team {
+        width: calc(100% - 28px);
+        padding: 25px 12px;
+        margin: 25px auto;
+    }
+
+    .team-members {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* DONATIONS TABLE CARD */
 
     .donation-table {
         width: calc(100% - 28px);
@@ -1315,7 +1088,8 @@ footer p {
         font-size: 14px;
     }
 
-    /* FIT ALL FOUR TABLE COLUMNS */
+
+    /* MOBILE TABLE - ALL FOUR COLUMNS */
 
     .table-container {
         display: block;
@@ -1328,7 +1102,7 @@ footer p {
 
     .donation-table table {
         width: 100%;
-        min-width: 0 !important;
+        min-width: 0;
         max-width: 100%;
         table-layout: fixed;
         border-collapse: collapse;
@@ -1350,7 +1124,7 @@ footer p {
         font-size: 10px;
         padding: 10px 4px;
         background-color: #174c36;
-        color: #ffffff;
+        color: white;
     }
 
     .donation-table th:nth-child(1),
@@ -1378,35 +1152,109 @@ footer p {
         line-height: 1.6;
     }
 
-    /* DONATION MESSAGE */
+
+    /* BE A PART OF THE CHANGE */
 
     .donation-message {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
         width: calc(100% - 28px);
-        max-width: 100%;
+        max-width: 550px;
+        min-height: 0;
         margin: 35px auto;
         padding: 35px 18px;
         box-sizing: border-box;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .donation-message .tagline {
+        font-size: 12px;
+        letter-spacing: 1.5px;
     }
 
     .donation-message h2 {
         font-size: 26px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+        overflow-wrap: anywhere;
     }
 
     .donation-message p {
+        width: 100%;
+        max-width: 100%;
         font-size: 15px;
+        line-height: 1.8;
+        margin: 0 auto 22px;
+        overflow-wrap: anywhere;
     }
 
     .donation-message .btn {
+        display: inline-block;
         max-width: 100%;
         padding: 13px 18px;
         font-size: 14px;
+        white-space: normal;
     }
+
+
+    /* ABOUT PAGE */
+
+    .page-heading + .intro,
+    .page-heading + .intro + .mission,
+    .page-heading + .intro + .mission + .intro,
+    .page-heading + .intro + .mission + .intro + .donation-message {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: calc(100% - 28px);
+        max-width: 100%;
+        min-height: 0;
+        margin: 20px auto;
+        padding: 28px 18px;
+        text-align: center;
+    }
+
+    .page-heading + .intro .intro-text,
+    .page-heading + .intro + .mission .mission-content,
+    .page-heading + .intro + .mission + .intro .intro-text {
+        width: 100%;
+        max-width: 100%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .page-heading + .intro .intro-text h2,
+    .page-heading + .intro + .mission h2,
+    .page-heading + .intro + .mission + .intro .intro-text h2,
+    .page-heading + .intro + .mission + .intro + .donation-message h2 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .page-heading + .intro .intro-text p,
+    .page-heading + .intro + .mission p,
+    .page-heading + .intro + .mission + .intro .intro-text p,
+    .page-heading + .intro + .mission + .intro + .donation-message p {
+        width: 100%;
+        max-width: 100%;
+        font-size: 15px;
+        text-align: center;
+    }
+
 
     /* DONATION FORM */
 
     .donation-form {
         width: 100%;
         padding: 10px 14px 30px;
+    }
+
+    .donation-form h2 {
+        font-size: 27px;
     }
 
     .donation-form form {
@@ -1418,31 +1266,75 @@ footer p {
     .donation-form input:not([type="radio"]),
     .donation-form select,
     .donation-form textarea {
+        width: 100%;
         max-width: 100%;
         min-width: 0;
     }
 
-    /* ABOUT PAGE */
-
-    .page-heading + .intro,
-    .page-heading + .intro + .mission,
-    .page-heading + .intro + .mission + .intro,
-    .page-heading + .intro + .mission + .intro + .donation-message {
-        width: calc(100% - 28px);
-        max-width: 100%;
-        min-height: 0;
-        margin: 20px auto;
-        padding: 28px 18px;
+    .donation-form .radio-options {
+        flex-direction: column;
+        gap: 12px;
     }
+
+
+    /* THANK YOU CONTAINER ON FORM PAGE */
+
+    .donation-form + .donation-message {
+        display: block;
+        width: calc(100% - 28px);
+        max-width: 550px;
+        min-height: 0;
+        margin: 30px auto 40px;
+        padding: 35px 18px;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .donation-form + .donation-message h2 {
+        font-size: 27px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .donation-form + .donation-message p {
+        width: 100%;
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.8;
+        margin: auto;
+    }
+
 
     /* FOOTER */
 
     footer {
+        display: block;
         width: 100%;
         max-width: 100%;
-        padding: 28px 14px;
+        margin: 35px 0 0;
+        padding: 30px 18px;
+        text-align: center;
+        box-sizing: border-box;
         overflow-wrap: anywhere;
     }
+
+    footer h3 {
+        font-size: 22px;
+        line-height: 1.5;
+        margin-bottom: 10px;
+    }
+
+    footer p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .copyright {
+        font-size: 13px;
+    }
+
+
+    /* IMAGES */
 
     img {
         max-width: 100%;
@@ -1451,19 +1343,27 @@ footer p {
 }
 
 
-/* ============================= */
-/* EXTRA SMALL MOBILE */
-/* ============================= */
+/* =========================================
+   17. EXTRA SMALL MOBILE SCREENS
+========================================= */
 
 @media screen and (max-width: 380px) {
 
     header .logo {
-        font-size: 22px !important;
+        font-size: 22px;
+    }
+
+    header .nav-links {
+        gap: 2px;
     }
 
     header .nav-links a {
-        font-size: 12px !important;
-        padding: 6px 7px !important;
+        font-size: 12px;
+        padding: 6px 7px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
     }
 
     .donation-table {
@@ -1478,5 +1378,27 @@ footer p {
 
     .donation-table th {
         font-size: 9px;
+    }
+
+    .donation-message {
+        width: calc(100% - 24px);
+        padding: 28px 14px;
+    }
+
+    .donation-message h2 {
+        font-size: 23px;
+    }
+
+    .donation-form + .donation-message {
+        width: calc(100% - 24px);
+        padding: 28px 14px;
+    }
+
+    .donation-form + .donation-message h2 {
+        font-size: 24px;
+    }
+
+    footer {
+        padding: 25px 14px;
     }
 }
